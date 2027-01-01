@@ -116,11 +116,8 @@ export function buildSite(out, options = {}) {
     if (!existsSync(file)) continue
     const built = readFileSync(file, 'utf8')
     const main = /<main[^>]*>([\s\S]*?)<\/main>/.exec(built)?.[1]
-    const heading = /<h[12][^>]*>([\s\S]*?)<\/h[12]>/
-      .exec(main ?? '')?.[1]
-      .replace(/<[^>]+>/g, '')
-      .trim()
-    if (!heading) throw new Error(`The ${name} page came out of "next build" without a heading`)
+    const heading = /<title>([^<|]+)/.exec(built)?.[1].trim()
+    if (!heading || !main) throw new Error(`The ${name} page came out of "next build" without a title`)
     const address = `/${name}/`
     save(
       address,
