@@ -85,7 +85,7 @@ test('the application opens the form for the chosen situation', async ({ page, c
   await page.goto('/apply/')
   const next = page.getByRole('button', { name: 'CONTINUE' })
   await expect(next).toBeDisabled()
-  await page.getByText('Specialty Services').click()
+  await page.getByText('Specialty Services', { exact: true }).click()
   await expect(next).toBeHidden()
   await expect(page.getByText('please contact us directly')).toBeVisible()
   await page.getByText('Re-Entry', { exact: true }).click()

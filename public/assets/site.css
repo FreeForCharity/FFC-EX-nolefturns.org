@@ -46,6 +46,10 @@
   margin: 0;
   padding: 0;
 }
+/* The menu's moving glow reaches past the edge: a phone must not scroll sideways for it */
+body > div {
+  overflow-x: clip;
+}
 body {
   font-family: var(--font-body);
   background-color: var(--slate);

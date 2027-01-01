@@ -128,10 +128,12 @@ export function buildSite(out, options = {}) {
       )
     )
   }
-  save(
-    '/404.html',
-    shell({ ...common, address: '/404.html', hide: true, main: notFoundPage(ctx) }, ctx)
+  const missing = shell(
+    { ...common, address: '/404.html', hide: true, main: notFoundPage(ctx) },
+    ctx
   )
+  save('/404.html', missing)
+  if (existsSync(join(out, '404'))) save('/404/', missing) // "next build" writes both
 
   const forwards = [...content.redirects]
   for (const post of posts) {
