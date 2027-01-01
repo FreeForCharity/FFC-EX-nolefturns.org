@@ -153,60 +153,41 @@ export type SiteConfig = {
 }
 
 export const siteConfig: SiteConfig = {
-  name: 'Free For Charity',
-  tagline: 'Reduce Costs, Increase Impact',
+  // The website's own words live in content/. This file feeds only the policy
+  // pages, which "next build" makes and scripts/build-site.mjs puts in the
+  // site's design.
+  name: 'Nolef Turns',
+  tagline: 'Home For Good',
   mission:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
-  // Empty = the footer's Donate / Volunteer links email contactEmail instead.
-  donationUrl: '',
-  volunteerUrl: '',
-  description:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
-  shortDescription:
-    'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
-  url: 'https://ffcworkingsite1.org',
-  twitterHandle: '@freeforcharity',
-  contactEmail: 'clarkemoyer@freeforcharity.org',
-  keywords: [
-    'nonprofit',
-    'charity',
-    'volunteer',
-    'donate',
-    'free hosting',
-    'domains',
-    'Microsoft 365',
-  ],
-  themeColor: '#ffffff',
+    'Nolef Turns reduces recidivism by supporting and advocating alongside people with court and justice involvement in Virginia.',
+  donationUrl: 'https://nolefturns.salsalabs.org/donate',
+  volunteerUrl: 'https://secure.lglforms.com/form_engine/s/iIFsySBvnZlYqaeVMiu_mw',
+  description: 'Home For Good',
+  shortDescription: 'Home For Good',
+  // Changes to https://nolefturns.org together with adding public/CNAME.
+  url: 'https://freeforcharity.github.io',
+  twitterHandle: '@nolefturnsinc',
+  contactEmail: 'info@nolefturns.org',
+  keywords: ['reentry', 'criminal justice reform', 'record sealing', 'expungement', 'Virginia'],
+  themeColor: '#294690',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
-    { label: 'Facebook', href: 'https://www.facebook.com/freeforcharity' },
-    { label: 'X (Twitter)', href: 'https://x.com/freeforcharity1' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/freeforcharity/' },
-    // Repo name uses underscores — the hyphenated variant 404s.
-    { label: 'GitHub', href: 'https://github.com/FreeForCharity/FFC-IN-Footer_Only_Template' },
+    { label: 'Facebook', href: 'https://facebook.com/NLTInc' },
+    { label: 'Instagram', href: 'https://instagram.com/nolefturnsinc' },
+    { label: 'X (Twitter)', href: 'https://twitter.com/nolefturnsinc' },
+    { label: 'LinkedIn', href: 'https://linkedin.com/company/nolefturnsinc' },
   ],
-  ein: '46-2471893',
-  phone: { display: '(520) 222-8104', tel: '5202228104' },
+  ein: '47-5341386',
+  phone: { display: '(804) 918-6470', tel: '8049186470' },
   addresses: [
     {
-      label: 'Main Address',
-      lines: ['4030 Wake Forrest Road', 'Suite 349 Raleigh North', 'Carolina 27609'],
-      mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=4030+Wake+Forrest+Road+Suite+349+Raleigh+NC+27609',
-    },
-    {
-      label: 'PA Office Address',
-      lines: ['301 Science Park Road Suite', '119 State College PA 16803'],
-      mapUrl:
-        'https://www.google.com/maps/place/Free+For+Charity/@40.7768455,-77.8963305,17z/data=!3m1!4b1!4m6!3m5!1s0x89cea944b44a2e01:0x6fc2d6bf09e00a0f!8m2!3d40.7768415!4d-77.8937556!16s%2Fg%2F11vzvbl2d7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D',
+      label: 'Office',
+      lines: ['3002 Hungary Spring Rd. Ste. 102', 'Richmond, VA 23228'],
+      mapUrl: 'https://maps.google.com/?q=3002+Hungary+Spring+Rd+Ste+102+Richmond+VA+23228',
     },
   ],
   taxStatusLabel: 'a US 501c3 Non Profit',
-  guidestar: {
-    profileUrl: 'https://www.guidestar.org/profile/46-2471893',
-    directProfileUrl:
-      'https://www.guidestar.org/profile/shared/bbbe173a-87b9-4af9-a8a2-cae255a95742',
-  },
+  guidestar: { profileUrl: '', directProfileUrl: '' },
   supportedBy: {
     name: 'Free For Charity',
     url: 'https://freeforcharity.org',
@@ -364,5 +345,5 @@ export function volunteerHref(): string {
   return linkOrEmail(siteConfig.volunteerUrl, `Volunteering with ${siteConfig.name}`)
 }
 
-/** The charity these policies speak for. `siteConfig` still holds Free For Charity's own details. */
-export const charityName = 'nolefturns.org'
+/** The organization these policies speak for. */
+export const charityName = siteConfig.name

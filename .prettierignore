@@ -30,3 +30,7 @@ playwright-report
 .DS_Store
 *.pem
 DEPENDABOT.md
+# The website's words and pictures: edited by hand in GitHub, never reformatted
+content/
+originals/
+public/media/

@@ -1,0 +1,12 @@
+# Old addresses that should keep working: "/old/ -> /new/", one to a line.
+# Every blog post's old WordPress address (/post-name/) is added by itself.
+/faqs/ -> /faq/
+/donate/ -> https://nolefturns.salsalabs.org/donate
+/about-us/ -> /p/about-us/
+/about-us/meet-our-founder/ -> /p/meet-our-founder/
+/meet-our-founder/ -> /p/meet-our-founder/
+/partners/ -> /p/partners/
+/employment/ -> /p/employment/
+/privacy-policy/ -> /p/privacy-policy/
+/home/ -> /
+/terms-of-service/ -> /p/terms-of-use/

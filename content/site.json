@@ -1,0 +1,178 @@
+{
+  "name": "Nolef Turns",
+  "pageTitle": "Nolef Turns",
+  "searchDescription": "Home For Good",
+  "menu": [
+    {
+      "label": "Get Help",
+      "links": [
+        {
+          "label": "Apply",
+          "link": "/apply/"
+        },
+        {
+          "label": "Programs",
+          "link": "/programs/"
+        },
+        {
+          "label": "Resources",
+          "link": "/resources/"
+        },
+        {
+          "label": "Blog",
+          "link": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Get Acquainted",
+      "links": [
+        {
+          "label": "About Us",
+          "link": "/p/about-us/"
+        },
+        {
+          "label": "Meet Our Founder",
+          "link": "/p/meet-our-founder/"
+        },
+        {
+          "label": "Partners",
+          "link": "/p/partners/"
+        },
+        {
+          "label": "FAQs",
+          "link": "/faq/"
+        },
+        {
+          "label": "Team",
+          "link": "/team/"
+        },
+        {
+          "label": "Career Opportunities",
+          "link": "/p/employment/"
+        },
+        {
+          "label": "Media",
+          "link": "/media/"
+        }
+      ]
+    },
+    {
+      "label": "Get Involved",
+      "links": [
+        {
+          "label": "Ways to Support",
+          "link": "/support/"
+        },
+        {
+          "label": "Volunteer",
+          "link": "/volunteer/"
+        },
+        {
+          "label": "Events",
+          "link": "/events/"
+        }
+      ]
+    },
+    {
+      "label": "Our Issues",
+      "links": [
+        {
+          "label": "Legislative Priorities",
+          "link": "/g/legislative-priorities/"
+        },
+        {
+          "label": "Right to Vote Campaign",
+          "link": "https://restorevoteva.org/"
+        },
+        {
+          "label": "Expungement/Record Sealing",
+          "link": "/p/va-expungement/"
+        }
+      ]
+    },
+    {
+      "label": "Virginia Justice Conference",
+      "links": [
+        {
+          "label": "Virginia Justice Conference",
+          "link": "https://www.virginiajusticeconference.com"
+        },
+        {
+          "label": "Purchase Tickets",
+          "link": "https://givebutter.com/2026vjc"
+        }
+      ]
+    }
+  ],
+  "donate": {
+    "label": "DONATE",
+    "link": "https://nolefturns.salsalabs.org/donate"
+  },
+  "social": {
+    "Facebook": "https://facebook.com/NLTInc",
+    "Instagram": "https://instagram.com/nolefturnsinc",
+    "X (Twitter)": "https://twitter.com/nolefturnsinc",
+    "LinkedIn": "https://linkedin.com/company/nolefturnsinc",
+    "YouTube": "https://www.youtube.com/@Nolefturnsinc"
+  },
+  "footerLinks": [
+    {
+      "label": "Privacy Policy",
+      "link": "/p/privacy-policy/"
+    },
+    {
+      "label": "Donor Privacy Policy",
+      "link": "/p/donor-privacy-policy/"
+    },
+    {
+      "label": "Terms of Use",
+      "link": "/p/terms-of-use/"
+    },
+    {
+      "label": "Legal Notices",
+      "link": "/p/legal-notices/"
+    },
+    {
+      "label": "DMCA",
+      "link": "/p/dmca/"
+    }
+  ],
+  "address": "3002 Hungary Spring Rd. Ste. 102, Richmond, VA 23228",
+  "mapSearch": "3002 Hungary Spring Rd Ste 102 Richmond VA 23228",
+  "phone": "(804) 918-6470",
+  "email": "info@nolefturns.org",
+  "legalName": "Nolef Turns, Inc.",
+  "ein": "47-5341386",
+  "hours": "Mon–Fri 10am—5pm",
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "NonprofitOrganization",
+    "name": "Nolef Turns, Inc.",
+    "alternateName": "Nolef Turns",
+    "url": "https://nolefturns.org",
+    "logo": "https://nolefturns.org/icon.png",
+    "description": "A Virginia 501(c)(3) nonprofit dedicated to reducing recidivism by providing pre-entry, re-entry, and post-conviction services for justice-involved individuals in Virginia.",
+    "foundingDate": "2016",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3002 Hungary Spring Rd. Ste. 102",
+      "addressLocality": "Richmond",
+      "addressRegion": "VA",
+      "postalCode": "23228",
+      "addressCountry": "US"
+    },
+    "telephone": "+18049186470",
+    "email": "info@nolefturns.org",
+    "openingHours": "Mo-Fr 10:00-17:00",
+    "sameAs": [
+      "https://facebook.com/NLTInc",
+      "https://instagram.com/nolefturnsinc",
+      "https://twitter.com/nolefturnsinc",
+      "https://linkedin.com/company/nolefturnsinc",
+      "https://www.youtube.com/@Nolefturnsinc"
+    ],
+    "taxID": "47-5341386",
+    "nonprofitStatus": "Nonprofit501c3"
+  }
+}

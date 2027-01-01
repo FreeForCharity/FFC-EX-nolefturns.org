@@ -18,7 +18,7 @@ export default function DonationPolicy() {
 
         <div className="prose max-w-none font-[var(--font-lato)] text-[18px] leading-[28px]">
           <p>
-            <strong>Effective Date:</strong> January 1, 2024
+            <strong>Effective Date:</strong> January 1, 2027
           </p>
 
           <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
@@ -34,9 +34,8 @@ export default function DonationPolicy() {
             </p>
           ) : (
             <p>
-              {siteConfig.name} {`(EIN: ${siteConfig.ein})`} has not yet received IRS recognition as
-              a 501(c)(3) organization, so donations may not be tax-deductible. Please consult a tax
-              advisor before claiming a deduction.
+              Donations to {siteConfig.name} may not be tax-deductible. Please consult a tax advisor
+              before claiming a deduction.
             </p>
           )}
 
@@ -45,15 +44,15 @@ export default function DonationPolicy() {
           </h2>
           <p>
             Donations support {siteConfig.name}&apos;s mission and the administrative costs
-            necessary to carry it out: {siteConfig.mission}
+            necessary to carry it out. {siteConfig.mission}
           </p>
 
           <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
             Donation Processing
           </h2>
           <p>
-            Donations are processed securely through our payment partners. You will receive a
-            receipt for tax purposes via email after your donation is processed.
+            Online donations are processed by Salsa Labs. Other ways to give are listed on our Ways
+            to Support page.
           </p>
 
           <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
@@ -68,8 +67,8 @@ export default function DonationPolicy() {
             Privacy
           </h2>
           <p>
-            Donor information is kept confidential and will not be shared with third parties except
-            as required by law.
+            Our Donor Privacy Policy explains how we treat donor information. The company that
+            processes your payment handles payment details under its own privacy policy.
           </p>
 
           <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
