@@ -162,8 +162,10 @@ export const siteConfig: SiteConfig = {
     'Nolef Turns reduces recidivism by supporting and advocating alongside people with court and justice involvement in Virginia.',
   donationUrl: 'https://nolefturns.salsalabs.org/donate',
   volunteerUrl: 'https://secure.lglforms.com/form_engine/s/iIFsySBvnZlYqaeVMiu_mw',
-  description: 'Home For Good',
-  shortDescription: 'Home For Good',
+  description:
+    'Nolef Turns reduces recidivism by supporting and advocating alongside people with court and justice involvement in Virginia.',
+  shortDescription:
+    'Nolef Turns reduces recidivism by supporting and advocating alongside people with court and justice involvement in Virginia.',
   // Changes to https://nolefturns.org together with adding public/CNAME.
   url: 'https://freeforcharity.github.io',
   twitterHandle: '@nolefturnsinc',
@@ -183,7 +185,8 @@ export const siteConfig: SiteConfig = {
     {
       label: 'Office',
       lines: ['3002 Hungary Spring Rd. Ste. 102', 'Richmond, VA 23228'],
-      mapUrl: 'https://maps.google.com/?q=3002+Hungary+Spring+Rd+Ste+102+Richmond+VA+23228',
+      mapUrl:
+        'https://www.google.com/maps/search/?api=1&query=3002+Hungary+Spring+Rd+Ste+102+Richmond+VA+23228',
     },
   ],
   taxStatusLabel: 'a US 501c3 Non Profit',

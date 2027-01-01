@@ -116,7 +116,7 @@ export function buildSite(out, options = {}) {
     if (!existsSync(file)) continue
     const built = readFileSync(file, 'utf8')
     const main = /<main[^>]*>([\s\S]*?)<\/main>/.exec(built)?.[1]
-    const heading = /<h1[^>]*>([\s\S]*?)<\/h1>/
+    const heading = /<h[12][^>]*>([\s\S]*?)<\/h[12]>/
       .exec(main ?? '')?.[1]
       .replace(/<[^>]+>/g, '')
       .trim()

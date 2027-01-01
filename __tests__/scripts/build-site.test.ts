@@ -59,7 +59,7 @@ it('makes a page for every post and every file in content/pages', () => {
 it('has no link or picture on the site that goes nowhere', () => {
   // Made by "next build", which does not run here.
   const fromNext =
-    /^\/(cookie-policy|donation-policy|vulnerability-disclosure-policy|security-acknowledgements)\/$/
+    /^\/(manifest\.webmanifest|(cookie-policy|donation-policy|vulnerability-disclosure-policy|security-acknowledgements)\/)$/
   const broken = new Set<string>()
   for (const { address, html } of pages) {
     const found = [

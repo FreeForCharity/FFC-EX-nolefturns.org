@@ -385,7 +385,7 @@ export function blogList(page, posts, n, total, ctx) {
 /** A page from "next build", without the template's own colours and sizes. */
 export function policyPage(heading, html) {
   const body = html
-    .replace(/<h1[^>]*>[\s\S]*?<\/h1>/, '')
+    .replace(/<h[12][^>]*>[\s\S]*?<\/h[12]>/, '')
     .replace(/ class(Name)?="[^"]*"/g, '')
     .replace(/<(\/?)h1/g, '<$1h2')
   return (
@@ -475,7 +475,7 @@ ${ctx.preview || hide ? '<meta name="robots" content="noindex"/>\n' : ''}${hide 
 <link rel="icon" href="${url('/favicon.ico')}" sizes="48x48" type="image/x-icon"/>
 <link rel="icon" href="${url('/icon.svg')}" sizes="any" type="image/svg+xml"/>
 <link rel="apple-touch-icon" href="${url('/apple-icon.png')}" sizes="180x180"/>
-<link rel="manifest" href="${url('/site.webmanifest')}"/>
+<link rel="manifest" href="${url('/manifest.webmanifest')}"/>
 <link rel="stylesheet" href="${url('/assets/site.css')}"/>
 <script src="${url('/assets/site.js')}" defer></script>
 <script type="application/ld+json">${JSON.stringify(site.organization).replaceAll('<', '\\u003c')}</script>
