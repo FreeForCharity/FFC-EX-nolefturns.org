@@ -1,37 +1,29 @@
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import type { MetadataRoute } from 'next'
 import { siteUrl } from '@/lib/site.config'
 
 export const dynamic = 'force-static'
 
-type SitemapEntry = {
-  path: string
-  changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency']
-  priority: number
-}
+const CONTENT = join(process.cwd(), 'content')
+const files = (folder: string) =>
+  readdirSync(join(CONTENT, folder)).filter((name) => name.endsWith('.md'))
 
-/**
- * Route identifiers, written without a trailing slash. `siteUrl()` applies
- * the site's `trailingSlash` policy (and the GitHub Pages basePath) so every
- * `<loc>` is emitted in the exact shape the export serves — do NOT hand-write
- * the served shape here.
- */
-export const routes: readonly SitemapEntry[] = [
-  { path: '/', changeFrequency: 'weekly', priority: 1.0 },
-  { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/cookie-policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/terms-of-service', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/donation-policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/free-for-charity-donation-policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/vulnerability-disclosure-policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/security-acknowledgements', changeFrequency: 'monthly', priority: 0.2 },
+/** Every page people should find: the files in content/, and the policy pages. */
+export const routes: readonly { path: string }[] = [
+  ...files('pages').map((name) => {
+    const address = /^address:\s*(\S+)/m.exec(readFileSync(join(CONTENT, 'pages', name), 'utf8'))
+    return address?.[1].replace(/(.)\/$/, '$1') ?? '/'
+  }),
+  ...files('posts').map((name) => `/blog/${name.replace(/^\d{4}-\d{2}-\d{2}-|\.md$/g, '')}`),
+  '/cookie-policy',
+  '/donation-policy',
+  '/vulnerability-disclosure-policy',
+  '/security-acknowledgements',
 ]
+  .sort()
+  .map((path) => ({ path }))
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
-  return routes.map((entry) => ({
-    url: siteUrl(entry.path),
-    lastModified: now,
-    changeFrequency: entry.changeFrequency,
-    priority: entry.priority,
-  }))
+  return routes.map(({ path }) => ({ url: siteUrl(path) }))
 }

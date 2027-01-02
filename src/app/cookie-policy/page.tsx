@@ -108,106 +108,52 @@ export default function CookiePolicy() {
 
           {/* 3.2 Functional Cookies */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.2 Functional Cookies (Always Active)</strong>
+            <strong>3.2 Services on This Website</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            These cookies enable essential functionality such as donation processing and application
-            forms. They are necessary for these services to work and cannot be disabled if you wish
-            to use these features.
+            These services make parts of the website work and may set their own cookies. Each is
+            covered by its own privacy policy.
           </p>
-
-          {/* Microsoft Forms */}
-          <div className="bg-gray-50 p-4 rounded-lg mb-4">
-            <h4 className="font-semibold mb-2 text-[#333]">Microsoft Forms</h4>
-            <p className="text-sm mb-2 text-[#666]">
-              Used for our charity application form. Microsoft Forms may load additional third-party
-              services (including HubSpot) for form analytics and feedback collection. These
-              services are controlled by Microsoft.
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b">
-                    <th className="text-left py-2 pr-4 text-[#333]">Service</th>
-                    <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
-                    <th className="text-left py-2 text-[#333]">Load Trigger</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b">
-                    <td className="py-2 pr-4 font-mono text-[#666]">Microsoft Forms</td>
-                    <td className="py-2 pr-4 text-[#666]">Charity application form processing</td>
-                    <td className="py-2 text-[#666]">When application modal opened</td>
-                  </tr>
-                  <tr>
-                    <td className="py-2 pr-4 font-mono text-[#666]">
-                      HubSpot (via Microsoft Forms)
-                    </td>
-                    <td className="py-2 pr-4 text-[#666]">Form analytics and feedback</td>
-                    <td className="py-2 text-[#666]">Loaded by Microsoft Forms</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs mt-2 text-gray-600">
-              Privacy Policy:{' '}
-              <a
-                href="https://privacy.microsoft.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                https://privacy.microsoft.com/
-              </a>
-            </p>
-            <p className="text-xs mt-1 text-gray-600">
-              HubSpot Privacy:{' '}
-              <a
-                href="https://legal.hubspot.com/privacy-policy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                https://legal.hubspot.com/privacy-policy
-              </a>
-            </p>
-          </div>
-
-          {/* Zeffy */}
-          <div className="bg-gray-50 p-4 rounded-lg mb-4">
-            <h4 className="font-semibold mb-2 text-[#333]">Zeffy Donation Platform</h4>
-            <p className="text-sm mb-2 text-[#666]">
-              Zero-fee donation processing platform embedded on our website to accept donations.
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b">
-                    <th className="text-left py-2 pr-4 text-[#333]">Service</th>
-                    <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
-                    <th className="text-left py-2 text-[#333]">Load Trigger</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td className="py-2 pr-4 font-mono text-[#666]">Zeffy</td>
-                    <td className="py-2 pr-4 text-[#666]">Donation form and payment processing</td>
-                    <td className="py-2 text-[#666]">Embedded on donation section</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs mt-2 text-gray-600">
-              Privacy Policy:{' '}
-              <a
-                href="https://www.zeffy.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                https://www.zeffy.com/privacy
-              </a>
-            </p>
+          <div className="bg-gray-50 p-4 rounded-lg mb-4 overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b">
+                  <th className="text-left py-2 pr-4 text-[#333]">Service</th>
+                  <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
+                  <th className="text-left py-2 text-[#333]">When it loads</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="py-2 pr-4 text-[#666]">
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 underline"
+                    >
+                      Google Maps
+                    </a>
+                  </td>
+                  <td className="py-2 pr-4 text-[#666]">Map of our office</td>
+                  <td className="py-2 text-[#666]">At the foot of every page</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="py-2 pr-4 text-[#666]">
+                    <a
+                      href="https://policies.google.com/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 underline"
+                    >
+                      YouTube
+                    </a>
+                  </td>
+                  <td className="py-2 pr-4 text-[#666]">Videos</td>
+                  <td className="py-2 text-[#666]">On pages that show a video</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
           {/* 3.3 Analytics Cookies */}
@@ -232,16 +178,10 @@ export default function CookiePolicy() {
             </p>
             <p className="text-sm text-[#666] mb-2">
               Everywhere else, Google Analytics cookies are set from your first visit. You can turn
-              them off at any time using the Cookie Preferences link in our footer, and we will
-              delete the cookies listed below when you do. Which of these defaults applies to you is
+              them off at any time using the Cookie settings link in our footer, and we will delete
+              the cookies listed below when you do. Which of these defaults applies to you is
               determined by Google from your IP address at the time of your visit; IP geolocation is
               approximate.
-            </p>
-            <p className="text-sm text-[#666]">
-              <strong>Microsoft Clarity is different.</strong> It records how visitors move through
-              pages, so it runs <strong>only if you explicitly accept</strong> analytics cookies —
-              everywhere in the world, not just in Europe. Declining, or simply not answering the
-              banner, keeps it off.
             </p>
           </div>
 
@@ -294,102 +234,6 @@ export default function CookiePolicy() {
             </p>
           </div>
 
-          {/* Microsoft Clarity */}
-          <div className="bg-gray-50 p-4 rounded-lg mb-4">
-            <h4 className="font-semibold mb-2 text-[#333]">Microsoft Clarity</h4>
-            <p className="text-sm mb-2 text-[#666]">
-              Microsoft Clarity is a user behavior analytics tool that helps us understand how users
-              interact with our website through session recordings and heatmaps.
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b">
-                    <th className="text-left py-2 pr-4 text-[#333]">Cookie Name</th>
-                    <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
-                    <th className="text-left py-2 text-[#333]">Duration</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b">
-                    <td className="py-2 pr-4 font-mono text-[#666]">_clck</td>
-                    <td className="py-2 pr-4 text-[#666]">Persists Clarity User ID</td>
-                    <td className="py-2 text-[#666]">1 year</td>
-                  </tr>
-                  <tr>
-                    <td className="py-2 pr-4 font-mono text-[#666]">_clsk</td>
-                    <td className="py-2 pr-4 text-[#666]">Session cookie</td>
-                    <td className="py-2 text-[#666]">1 day</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs mt-2 text-gray-600">
-              Privacy Policy:{' '}
-              <a
-                href="https://privacy.microsoft.com/en-us/privacystatement"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                https://privacy.microsoft.com/privacystatement
-              </a>
-            </p>
-          </div>
-
-          {/* 3.4 Marketing Cookies */}
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.4 Marketing Cookies (Requires Consent)</strong>
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            These cookies are used to track visitors across websites. The intention is to display
-            ads that are relevant and engaging for users and thereby more valuable for publishers
-            and advertisers.
-          </p>
-
-          {/* Meta Pixel */}
-          <div className="bg-gray-50 p-4 rounded-lg mb-4">
-            <h4 className="font-semibold mb-2 text-[#333]">Meta Pixel (Facebook Pixel)</h4>
-            <p className="text-sm mb-2 text-[#666]">
-              The Meta Pixel is an analytics tool that helps us measure the effectiveness of
-              advertising by understanding the actions people take on our website.
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b">
-                    <th className="text-left py-2 pr-4 text-[#333]">Cookie Name</th>
-                    <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
-                    <th className="text-left py-2 text-[#333]">Duration</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b">
-                    <td className="py-2 pr-4 font-mono text-[#666]">_fbp</td>
-                    <td className="py-2 pr-4 text-[#666]">Tracks user behavior for advertising</td>
-                    <td className="py-2 text-[#666]">3 months</td>
-                  </tr>
-                  <tr>
-                    <td className="py-2 pr-4 font-mono text-[#666]">fr</td>
-                    <td className="py-2 pr-4 text-[#666]">Enables ad delivery and targeting</td>
-                    <td className="py-2 text-[#666]">3 months</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs mt-2 text-gray-600">
-              Privacy Policy:{' '}
-              <a
-                href="https://www.facebook.com/privacy/policy/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                https://www.facebook.com/privacy/policy/
-              </a>
-            </p>
-          </div>
-
           {/* Section 4 */}
           <ol className="list-decimal list-inside pb-[1em]" start={4}>
             <li>
@@ -411,13 +255,10 @@ export default function CookiePolicy() {
           </p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Accept All:</strong> Allow all cookies including analytics and marketing
+              <strong>Accept:</strong> Allow analytics cookies
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Decline All:</strong> Only essential cookies will be used
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Customize:</strong> Choose which types of cookies you want to allow
+              <strong>Decline:</strong> No analytics cookies; ones already set are deleted
             </li>
           </ul>
 
@@ -468,17 +309,6 @@ export default function CookiePolicy() {
                 Google Analytics Opt-out Browser Add-on
               </a>
             </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Meta (Facebook):</strong>{' '}
-              <a
-                href="https://www.facebook.com/settings/?tab=ads"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 underline"
-              >
-                Facebook Ad Settings
-              </a>
-            </li>
           </ul>
 
           {/* Section 5 */}
@@ -492,12 +322,11 @@ export default function CookiePolicy() {
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             We do not sell or share personal information as defined by the CCPA/CPRA, so there is
             nothing for a Global Privacy Control or Do Not Track signal to opt out of, and this site
-            does not read those browser signals. In the EEA, the UK, and Switzerland, analytics and
-            marketing cookies are off until you opt in through the consent banner. Everywhere else,
-            analytics cookies are set from your first visit under Google Consent Mode; you can turn
-            them off at any time via the Cookie Preferences link in the footer, and we delete the
-            cookies this site set when you do. Session recording (Microsoft Clarity) and marketing
-            tags (Meta Pixel) load only after your explicit opt-in, everywhere in the world.
+            does not read those browser signals. In the EEA, the UK, and Switzerland, analytics
+            cookies are off until you opt in through the consent banner. Everywhere else, analytics
+            cookies are set from your first visit under Google Consent Mode; you can turn them off
+            at any time via the Cookie settings link in the footer, and we delete the cookies this
+            site set when you do.
           </p>
 
           {/* Section 6 */}

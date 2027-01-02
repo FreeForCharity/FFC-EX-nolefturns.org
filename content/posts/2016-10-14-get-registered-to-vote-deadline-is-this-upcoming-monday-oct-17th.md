@@ -1,0 +1,10 @@
+---
+title: Get registered to vote... deadline is this upcoming Monday Oct 17th!
+date: 2016-10-14
+---
+
+\1. Check your voter registration status [https://vote.elections.virginia.gov/VoterInformation](https://vote.elections.virginia.gov/VoterInformation)2. Update your address, if necessary3. Register, if you don’t see ACTIVE beside your status [https://vote.elections.virginia.gov/VoterInformation](https://vote.elections.virginia.gov/VoterInformation)4. If applicable, check your restoration of rights status [https://solutions.virginia.gov/RestorationOfRights/search](https://www.facebook.com/l.php?u=https%3A%2F%2Fsolutions.virginia.gov%2FRestorationOfRights%2Fsearch&h=0AQGQqL-aAQHXILI8maqQyzgcHysva5wb_Ru7KeZ9ABiSXg&enc=AZMD3akk7KsWvIZFLhlK47wd5PJKKM240RmxQdv_Fvnvz668rNWHKXEzkH-0irmKyxrhFVj1Mwanb1kudxeNLyRh8tI5Su8M4jIPBAvtRzOSRFRrPh4SCbAMxdh-3q6a2yVnnv6qRbbGtXW_b98tiUAPfAlNnyYi8cuuGPzhE8nAL-IvaUy6_J-RSrhyHmmK3q-4h__BRjQ8cigJHrEsaL6M&s=1) (Even if you have not received your certificate, if it says GRANTED, GET REGISTERED TODAY)5. If you do not have a valid VA ID, you will not be able to register online. Please do not mail your voter registration application. Go in to your local registrar today AND get a free photo ID to use for voting in November.6. If you know someone who may be eligible (elderly, ex-offender, teen who will be 18 by November), remind them to get registered by Monday Oct 17th or see if you can help them out, if needed.7. If you need help (no matter how trivial you think it may be), call [Nolef Turns Inc.](https://www.facebook.com/NLTInc/) 804-918-6470 and I will do my best to help you out.8. If you live in the Richmond, Petersburg, Henrico, Chesterfield, or Hanover areas and cannot register online or cannot get to your registrar before Monday, please don’t mail your application. If you call, I will bring an application to complete and hand deliver it before the deadline.9. PLEASE PLEASE PLEASE SHARE!
+
+![](/media/posts/get-registered-to-vote-deadline-is-this-upcoming-monday-oct-17th.jpg)
+
+Copyright © 2017 Nolef Turns, Inc. All rights reserved.

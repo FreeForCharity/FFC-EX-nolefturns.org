@@ -1,6 +1,16 @@
-# FFC Footer-Only Template
+# Nolef Turns website
 
-A focused Next.js template that gives nonprofit websites a professional footer, legal policy pages, cookie compliance, analytics tracking, and team display -- all the backend formality a charity site needs.
+A copy of nolefturns.org that runs on GitHub Pages and needs no server. Every word and picture is a
+plain file in this repository:
+
+- [`content/`](content/README.md): the pages, 192 blog posts, events, menu, banner and popup. Its
+  README tells an AI agent where everything is.
+- `public/media/`: the pictures and flyers. `originals/` keeps the full-size versions of the large ones.
+- `scripts/build-site.mjs`: turns those files into the website. `node scripts/build-site.mjs out`
+  works on its own, with nothing installed.
+
+Donations (Salsa Labs), tickets (Givebutter) and the application, volunteer and partner forms (Little
+Green Light) stay with those services; the site links to them.
 
 ## Manage this site
 
@@ -42,6 +52,8 @@ You work in this repository directly, with an AI coding assistant or by hand.
 The help section of [Edit your charity's website](https://ffcadmin.org/site-owner/) explains how to reach FFC,
 including by text message. Please don't post personal details in GitHub issues; this repository
 is public.
+
+# About the FFC template underneath
 
 ## Why This Template Exists
 
