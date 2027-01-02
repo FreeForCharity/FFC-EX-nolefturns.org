@@ -3,8 +3,8 @@
 A copy of nolefturns.org that runs on GitHub Pages and needs no server. Every word and picture is a
 plain file in this repository:
 
-- [`content/`](content/README.md): the pages, 192 blog posts, events, menu, banner and popup. Start
-  with its README, which shows how to edit in a web browser.
+- [`content/`](content/README.md): the pages, 192 blog posts, events, menu, banner and popup. Its
+  README tells an AI agent where everything is.
 - `public/media/`: the pictures and flyers. `originals/` keeps the full-size versions of the large ones.
 - `scripts/build-site.mjs`: turns those files into the website. `node scripts/build-site.mjs out`
   works on its own, with nothing installed.
@@ -19,11 +19,8 @@ wants to change the website starts with this section.
 
 ### Site owners: the charity's staff and board
 
-You decide what the site says. You do not need to know any code, and there are two ways to work:
-
-- **In your web browser, without AI:** follow [content/README.md](content/README.md).
-- **With an AI assistant:** describe a change in plain English, check the preview, and approve it.
-  The steps below set that up.
+You decide what the site says. You do not need to know any code. You describe a change in plain
+English to an AI assistant, check the preview, and approve it.
 
 1. **Get access.** Create a free GitHub account with two-factor sign-in turned on, then ask FFC
    to add you to this repository. Then

@@ -1,20 +1,15 @@
-# Edit the Nolef Turns website
+# Nolef Turns: the words, for AI agents
 
-Every word on the website is in this folder, in plain text. You change a file in your web browser,
-GitHub checks it, and the website updates itself. There is nothing to install.
+This folder holds every word on the website in plain text. It is written for an AI agent working for the charity: the person says
+what they want in plain English, and the agent makes the change here.
 
-## Make a change
+## Working with the person
 
-1. Sign in to GitHub and open the file you want from the list below.
-2. Press the pencil at the top right of the file.
-3. Change the words. Leave the names before the colons (`title:`, `date:`) as they are.
-4. Press **Commit changes**, choose **Create a new branch**, then press **Propose changes** and
-   **Create pull request**.
-5. Wait for the check called **Test and Build**. A green tick means the site built. A red cross
-   means something needs fixing: press it, and the last lines say in plain words what and where.
-6. Press **Merge when ready**. The website shows the change a few minutes later.
-
-Nothing changes on the website before step 6, so you can stop at any point.
+- Change only what they asked for. Never invent a price, date, name or fact: ask.
+- Work on a new branch and open a pull request. Show the before and after in plain words.
+- Merge only after they say yes to that change. **Test and Build** must be green first.
+- If the check fails, its last lines say in plain words which file and line to fix. Fix it and go on.
+- Nothing on the website changes before the merge.
 
 ## Where things are
 
@@ -32,8 +27,7 @@ Nothing changes on the website before step 6, so you can stop at any point.
 
 ## Add an event
 
-Open `events/`, press **Add file**, then **Create new file**. Name it with the date first, like
-`2027-03-14-open-house.md`, and fill in this:
+Add a file to `events/`, named with the date first, like `2027-03-14-open-house.md`:
 
 ```
 ---
@@ -67,8 +61,7 @@ Write here. Leave an empty line between paragraphs.
 
 ## Add a picture
 
-Open [`public/media/`](../public/media), pick a folder, press **Add file**, then **Upload files**. Use
-small letters, numbers and hyphens in the name. A photo about 1600 pixels wide is plenty. Then use it
+Put the file in a folder of [`public/media/`](../public/media). Use small letters, numbers and hyphens in the name. A photo about 1600 pixels wide is plenty. Then use it
 by its address: `/media/posts/new-office.jpg`.
 
 ## The banner and the popup
