@@ -95,6 +95,8 @@ test('the application opens the form for the chosen situation', async ({ page, c
 
 test('the photo slideshow moves', async ({ page }) => {
   await seenBefore(page)
+  // The home page's cards float without end, so a click never finds the button at rest
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   const photos = page.locator('.home-carousel img')
   await expect(photos.nth(0)).toHaveCSS('opacity', '1')
